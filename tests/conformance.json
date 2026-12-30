@@ -1,0 +1,3745 @@
+{
+ "about": "Answers of django-scraper-check 0.3.5. Made by make_kit.py; never edit by hand.",
+ "base_settings": {
+  "site_key": "site-key",
+  "secret_key": "secret-key",
+  "lists_file": "test-lists.bin",
+  "address_header": "x-real-ip",
+  "exempt_paths": [
+   "/api/"
+  ]
+ },
+ "why": [
+  {
+   "name": "ordinary visitors",
+   "settings": {},
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "51.37.1.2"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    }
+   ]
+  },
+  {
+   "name": "on the lists",
+   "settings": {},
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "cloud"
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "11.22.33.7"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "scraper"
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "9.9.8.1"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "vpn"
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "2600:1f00:1:2::5"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "cloud"
+    }
+   ]
+  },
+  {
+   "name": "abroad",
+   "settings": {
+    "ask_abroad": true
+   },
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "51.37.1.2"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "abroad"
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    }
+   ]
+  },
+  {
+   "name": "scrapers by name",
+   "settings": {
+    "ask_names": [
+     "ownthing"
+    ]
+   },
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "GPTBot/1.2",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "name"
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Bytespider; x)",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "name"
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 HeadlessChrome/120.0",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "name"
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "MyOwnThing/1",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "name"
+    }
+   ]
+  },
+  {
+   "name": "not a browser",
+   "settings": {},
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "curl/8.5.0",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "browser"
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "python-requests/2.31",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "browser"
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "browser"
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "browser"
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "browser"
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Java/17.0.1",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "browser"
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "SomethingElse/1",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    }
+   ]
+  },
+  {
+   "name": "real browsers that send less",
+   "settings": {},
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) AppleWebKit/605.1.15 Version/15.0 Safari/604.1",
+      "accept-language": "en-US,en;q=0.9",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 Chrome/79.0.3945.88 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; DuckDuckBot/1.1)",
+      "accept-language": "en-US,en;q=0.9",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "WhatsApp/2.23",
+      "accept-language": "en-US,en;q=0.9",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": false,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    }
+   ]
+  },
+  {
+   "name": "search engines and monitors",
+   "settings": {},
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Googlebot/2.1)",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "66.249.64.5"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0+(compatible; UptimeRobot/2.0)",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "9.8.7.6"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0+(compatible; UptimeRobot/2.0)",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "cloud"
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; Googlebot/2.1)",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "cloud"
+    }
+   ]
+  },
+  {
+   "name": "only pages",
+   "settings": {},
+   "steps": [
+    {
+     "method": "POST",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "PUT",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "OPTIONS",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "HEAD",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "cloud"
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "cloud"
+    },
+    {
+     "method": "GET",
+     "path": "/api/x",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/apix",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "cloud"
+    },
+    {
+     "method": "GET",
+     "path": "/robots.txt",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/favicon.ico",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/.well-known/x",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/sitemap.xml",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/sitemap-2.xml.gz",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/sitemaps/x",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "cloud"
+    }
+   ]
+  },
+  {
+   "name": "allow and ask addresses",
+   "settings": {
+    "allow_ips": [
+     "11.22.33.7"
+    ],
+    "ask_ips": [
+     "8.20.30.0/24"
+    ]
+   },
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "11.22.33.7"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "cloud"
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "scraper"
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.31.1"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    }
+   ]
+  },
+  {
+   "name": "allow a network and one IPv6",
+   "settings": {
+    "allow_ips": [
+     "3.10.0.0/16",
+     "2600:1f00:1:2::5"
+    ]
+   },
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "curl/8",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "curl/8",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "2600:1f00:1:2::5"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "2600:1f00:1:3::1"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "cloud"
+    }
+   ]
+  },
+  {
+   "name": "allow names",
+   "settings": {
+    "allow_names": [
+     "Slackbot"
+    ]
+   },
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Slackbot-LinkExpanding 1.0",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "cloud"
+    }
+   ]
+  },
+  {
+   "name": "this server itself",
+   "settings": {},
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "curl/8",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    }
+   ]
+  },
+  {
+   "name": "signed in",
+   "settings": {},
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": true,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "11.22.33.7"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": true,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "9.9.8.1"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": true,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "2600:1f00:1:2::5"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": true,
+     "pass": "",
+     "why": null
+    }
+   ]
+  },
+  {
+   "name": "passed",
+   "settings": {},
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "abc",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "11.22.33.7"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "abc",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "9.9.8.1"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "abc",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "2600:1f00:1:2::5"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "abc",
+     "why": null
+    }
+   ]
+  },
+  {
+   "name": "off: ENABLED",
+   "settings": {
+    "enabled": false
+   },
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    }
+   ]
+  },
+  {
+   "name": "off: SITE_KEY",
+   "settings": {
+    "site_key": ""
+   },
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    }
+   ]
+  },
+  {
+   "name": "off: SECRET_KEY",
+   "settings": {
+    "secret_key": ""
+   },
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    }
+   ]
+  },
+  {
+   "name": "off: LISTS_FILE",
+   "settings": {
+    "lists_file": ""
+   },
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    }
+   ]
+  },
+  {
+   "name": "hidden files",
+   "settings": {},
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/.env",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "watcher"
+    },
+    {
+     "method": "GET",
+     "path": "/ordinary/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "watcher"
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.41"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    }
+   ]
+  },
+  {
+   "name": "hidden files, signed in",
+   "settings": {},
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/.git/config",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": true,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    }
+   ]
+  },
+  {
+   "name": "a rented address is still cloud after being caught",
+   "settings": {},
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/wp-login.php",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "watcher"
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "cloud"
+    }
+   ]
+  },
+  {
+   "name": "too many pages",
+   "settings": {
+    "pages_a_minute": 3
+   },
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/p/0",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/p/1",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/p/2",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/p/3",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "pages"
+    },
+    {
+     "method": "GET",
+     "path": "/p/4",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "pages"
+    },
+    {
+     "method": "GET",
+     "path": "/p/0",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.99"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    }
+   ]
+  },
+  {
+   "name": "the same page again and again",
+   "settings": {
+    "pages_a_minute": 3
+   },
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/p/1",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/p/1",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/p/1",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/p/1",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/p/1",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/p/1",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    }
+   ]
+  },
+  {
+   "name": "the query string is another page",
+   "settings": {
+    "pages_a_minute": 3
+   },
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/p/?n=0",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/p/?n=1",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/p/?n=2",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/p/?n=3",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "pages"
+    }
+   ]
+  },
+  {
+   "name": "too many in an hour",
+   "settings": {
+    "pages_an_hour": 3
+   },
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/p/0",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/p/1",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/p/2",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/p/3",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "pages"
+    },
+    {
+     "method": "GET",
+     "path": "/p/4",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "pages"
+    }
+   ]
+  },
+  {
+   "name": "too many with a pass",
+   "settings": {
+    "pages_a_minute": 3
+   },
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/p/0",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "abc",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/p/1",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "abc",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/p/2",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "abc",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/p/3",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "abc",
+     "why": "pages"
+    },
+    {
+     "method": "GET",
+     "path": "/p/9",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "other",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/p/8",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": true,
+     "pass": "abc",
+     "why": null
+    }
+   ]
+  },
+  {
+   "name": "straight to a page",
+   "settings": {
+    "ask_straight_to": [
+     "/item/"
+    ]
+   },
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/item/1",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {},
+     "signed_in": false,
+     "pass": "",
+     "why": "direct"
+    },
+    {
+     "method": "GET",
+     "path": "/item/1",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/item/1",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40",
+      "referer": "https://x.example/"
+     },
+     "cookies": {},
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/item/1",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40",
+      "sec-fetch-site": "same-origin"
+     },
+     "cookies": {},
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/item/1",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40",
+      "sec-fetch-site": "none"
+     },
+     "cookies": {},
+     "signed_in": false,
+     "pass": "",
+     "why": "direct"
+    },
+    {
+     "method": "GET",
+     "path": "/other/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {},
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/item/1",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "WhatsApp/2.23",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {},
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    }
+   ]
+  },
+  {
+   "name": "straight to a page with a visitor cookie",
+   "settings": {
+    "ask_straight_to": [
+     "/item/"
+    ],
+    "visitor_cookie": "visitor"
+   },
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/item/1",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "direct"
+    },
+    {
+     "method": "GET",
+     "path": "/item/1",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "visitor": "x"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    }
+   ]
+  },
+  {
+   "name": "Cloudflare in front",
+   "settings": {},
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "104.16.1.1",
+      "cf-connecting-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "104.16.1.1",
+      "cf-connecting-ip": "3.10.20.30"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "cloud"
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "104.16.1.1"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "104.16.1.1",
+      "cf-connecting-ip": "104.16.2.2"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "cloud"
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "3.10.20.30",
+      "cf-connecting-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "cloud"
+    }
+   ]
+  },
+  {
+   "name": "Cloudflare is not in front",
+   "settings": {
+    "behind_cloudflare": false
+   },
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "104.16.1.1",
+      "cf-connecting-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "cloud"
+    },
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "8.20.30.40"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": null
+    }
+   ]
+  },
+  {
+   "name": "only the name of a monitor when the lists have them",
+   "settings": {},
+   "steps": [
+    {
+     "method": "GET",
+     "path": "/some-page/",
+     "https": true,
+     "remote": "127.0.0.1",
+     "headers": {
+      "user-agent": "Pingdom.com_bot",
+      "accept-language": "en-US,en;q=0.9",
+      "sec-fetch-mode": "navigate",
+      "x-real-ip": "9.9.8.1"
+     },
+     "cookies": {
+      "seen": "1"
+     },
+     "signed_in": false,
+     "pass": "",
+     "why": "vpn"
+    }
+   ]
+  }
+ ],
+ "visitor": [
+  {
+   "remote": "127.0.0.1",
+   "address_header": "x-real-ip",
+   "headers": {
+    "x-real-ip": "8.20.30.40"
+   },
+   "settings": {},
+   "visitor": "8.20.30.40"
+  },
+  {
+   "remote": "3.10.20.30",
+   "address_header": "x-real-ip",
+   "headers": {
+    "x-real-ip": "8.20.30.40"
+   },
+   "settings": {},
+   "visitor": "3.10.20.30"
+  },
+  {
+   "remote": "10.0.0.4",
+   "address_header": "x-forwarded-for",
+   "headers": {
+    "x-forwarded-for": "8.20.30.40, 3.10.20.30"
+   },
+   "settings": {},
+   "visitor": "3.10.20.30"
+  },
+  {
+   "remote": "10.0.0.4",
+   "address_header": "x-forwarded-for",
+   "headers": {
+    "x-forwarded-for": "8.20.30.40, 10.0.0.9"
+   },
+   "settings": {},
+   "visitor": "8.20.30.40"
+  },
+  {
+   "remote": "10.0.0.4",
+   "address_header": "x-forwarded-for",
+   "headers": {
+    "x-forwarded-for": "8.20.30.40:51234"
+   },
+   "settings": {},
+   "visitor": "8.20.30.40"
+  },
+  {
+   "remote": "10.0.0.4",
+   "address_header": "x-forwarded-for",
+   "headers": {
+    "x-forwarded-for": "[2600:1f00:1:2::5]:51234"
+   },
+   "settings": {},
+   "visitor": "2600:1f00:1:2::5"
+  },
+  {
+   "remote": "10.0.0.4",
+   "address_header": "x-forwarded-for",
+   "headers": {
+    "x-forwarded-for": "8.20.30.40, junk"
+   },
+   "settings": {},
+   "visitor": "10.0.0.4"
+  },
+  {
+   "remote": "10.0.0.4",
+   "address_header": "x-forwarded-for",
+   "headers": {
+    "x-forwarded-for": "junk, 8.20.30.40"
+   },
+   "settings": {},
+   "visitor": "8.20.30.40"
+  },
+  {
+   "remote": "",
+   "address_header": "x-real-ip",
+   "headers": {
+    "x-real-ip": "8.20.30.40"
+   },
+   "settings": {},
+   "visitor": "8.20.30.40"
+  },
+  {
+   "remote": "",
+   "address_header": "x-real-ip",
+   "headers": {},
+   "settings": {},
+   "visitor": null
+  },
+  {
+   "remote": "unix:",
+   "address_header": "x-real-ip",
+   "headers": {
+    "x-real-ip": "8.20.30.40"
+   },
+   "settings": {},
+   "visitor": "8.20.30.40"
+  },
+  {
+   "remote": "8.20.30.40",
+   "address_header": "",
+   "headers": {},
+   "settings": {},
+   "visitor": "8.20.30.40"
+  },
+  {
+   "remote": "::ffff:8.20.30.40",
+   "address_header": "",
+   "headers": {},
+   "settings": {},
+   "visitor": "8.20.30.40"
+  },
+  {
+   "remote": "127.0.0.1",
+   "address_header": "",
+   "headers": {
+    "x-real-ip": "8.20.30.40"
+   },
+   "settings": {},
+   "visitor": "127.0.0.1"
+  },
+  {
+   "remote": "2600:1f00:1:2::5",
+   "address_header": "",
+   "headers": {},
+   "settings": {},
+   "visitor": "2600:1f00:1:2::5"
+  },
+  {
+   "remote": "9.9.8.1",
+   "address_header": "x-real-ip",
+   "headers": {
+    "x-real-ip": "8.20.30.40"
+   },
+   "settings": {
+    "trusted_proxies": [
+     "9.9.8.0/24"
+    ]
+   },
+   "visitor": "8.20.30.40"
+  },
+  {
+   "remote": "9.9.8.1",
+   "address_header": "x-real-ip",
+   "headers": {},
+   "settings": {
+    "trusted_proxies": [
+     "9.9.8.0/24"
+    ]
+   },
+   "visitor": null
+  },
+  {
+   "remote": "9.9.8.1",
+   "address_header": "x-forwarded-for",
+   "headers": {
+    "x-forwarded-for": "8.20.30.40, 9.9.8.77"
+   },
+   "settings": {
+    "trusted_proxies": [
+     "9.9.8.0/24"
+    ]
+   },
+   "visitor": "8.20.30.40"
+  },
+  {
+   "remote": "104.16.1.1",
+   "address_header": "",
+   "headers": {
+    "cf-connecting-ip": "8.20.30.40"
+   },
+   "settings": {},
+   "visitor": "8.20.30.40"
+  },
+  {
+   "remote": "104.16.1.1",
+   "address_header": "",
+   "headers": {},
+   "settings": {},
+   "visitor": null
+  },
+  {
+   "remote": "104.16.1.1",
+   "address_header": "",
+   "headers": {},
+   "settings": {
+    "ask_ips": [
+     "104.16.0.0/13"
+    ]
+   },
+   "visitor": "104.16.1.1"
+  },
+  {
+   "remote": "104.16.1.1",
+   "address_header": "",
+   "headers": {
+    "cf-connecting-ip": "10.0.0.1"
+   },
+   "settings": {},
+   "visitor": null
+  },
+  {
+   "remote": "104.16.1.1",
+   "address_header": "",
+   "headers": {
+    "cf-connecting-ip": "8.20.30.40"
+   },
+   "settings": {
+    "behind_cloudflare": false
+   },
+   "visitor": "104.16.1.1"
+  },
+  {
+   "remote": "127.0.0.1",
+   "address_header": "x-real-ip",
+   "headers": {
+    "x-real-ip": "2606:4700::1",
+    "cf-connecting-ip": "2600:1f00::1"
+   },
+   "settings": {},
+   "visitor": "2600:1f00::1"
+  },
+  {
+   "remote": "100.64.3.4",
+   "address_header": "x-forwarded-for",
+   "headers": {
+    "x-forwarded-for": "8.20.30.40"
+   },
+   "settings": {},
+   "visitor": "8.20.30.40"
+  },
+  {
+   "remote": "fe80::1",
+   "address_header": "x-real-ip",
+   "headers": {
+    "x-real-ip": "8.20.30.40"
+   },
+   "settings": {},
+   "visitor": "8.20.30.40"
+  },
+  {
+   "remote": "203.0.113.9",
+   "address_header": "x-real-ip",
+   "headers": {
+    "x-real-ip": "8.20.30.40"
+   },
+   "settings": {},
+   "visitor": "8.20.30.40"
+  }
+ ],
+ "reading": [
+  {
+   "format": "lines",
+   "text": "# hello\n1.2.3.0/24 ; SBL1\n1.2.4.0/24,US,x\n\n  2001:4860::/32\tfoo\nnot-an-address\n1.2.3.4#c\r\n300.1.1.1\n",
+   "spans": {
+    "4": [
+     [
+      "16909056",
+      "16909567"
+     ]
+    ],
+    "6": [
+     [
+      "2306204061344464896",
+      "2306204065639432191"
+     ]
+    ]
+   }
+  },
+  {
+   "format": "prefixes",
+   "text": "{\"prefixes\": [{\"ipv4Prefix\": \"1.2.3.0/24\"}, {\"ipv6Prefix\": \"2001:4860::/32\"}, {\"other\": 1}, {\"ipv4Prefix\": \"1.2.4.5/24\"}]}",
+   "spans": {
+    "4": [
+     [
+      "16909056",
+      "16909567"
+     ]
+    ],
+    "6": [
+     [
+      "2306204061344464896",
+      "2306204065639432191"
+     ]
+    ]
+   }
+  },
+  {
+   "format": "aws",
+   "text": "{\"prefixes\": [{\"ip_prefix\": \"3.0.0.0/9\"}, {\"ip_prefix\": \"3.128.0.0/9\"}], \"ipv6_prefixes\": [{\"ipv6_prefix\": \"2600:1f00::/24\"}]}",
+   "spans": {
+    "4": [
+     [
+      "50331648",
+      "67108863"
+     ]
+    ],
+    "6": [
+     [
+      "2738222658301722624",
+      "2738223757813350399"
+     ]
+    ]
+   }
+  },
+  {
+   "format": "oracle",
+   "text": "{\"regions\": [{\"cidrs\": [{\"cidr\": \"5.5.0.0/16\"}]}, {\"cidrs\": [{\"cidr\": \"5.6.0.0/16\"}]}]}",
+   "spans": {
+    "4": [
+     [
+      "84213760",
+      "84344831"
+     ]
+    ],
+    "6": []
+   }
+  },
+  {
+   "format": "home",
+   "text": "134217728,134217983,US\n134217984,134218239,us\n134218240,134218495,CA\n50510663839826803170344668290653093888,50510663839826803207238156438072197119,US",
+   "spans": {
+    "4": [
+     [
+      "134217728",
+      "134217983"
+     ]
+    ],
+    "6": [
+     [
+      "2738188573441261568",
+      "2738188573441261569"
+     ]
+    ]
+   }
+  },
+  {
+   "format": "hosting",
+   "text": "83951616,84017151,100,\"Hetzner Online GmbH\"\n84017152,84017407,101,Comcast Cable\n84082688,84082943,102,\"Best-Web_Hosting, LLC\"\n84082944,84083199,103,PebbleHost Ltd\n84148224,84148479,104,AFRIHOST SP (PTY) LTD\n84213760,84214015,105,Ghostly Internet\n84279296,84279551,106,HOSTKEY B.V.\n84344832,84345087,107,M247 Europe SRL\n84410368,84410623,108,NordVPN S.A.\n55832868898047719633825846016008519680,55832868977275882148090183609552470015,24940,Hetzner Online GmbH\nshort,row",
+   "spans": {
+    "4": [
+     [
+      "83951616",
+      "84017151"
+     ],
+     [
+      "84082688",
+      "84083199"
+     ],
+     [
+      "84279296",
+      "84279551"
+     ],
+     [
+      "84344832",
+      "84345087"
+     ]
+    ],
+    "6": [
+     [
+      "3026705887768084480",
+      "3026705892063051775"
+     ]
+    ]
+   }
+  },
+  {
+   "format": "vpn",
+   "text": "83951616,84017151,100,\"Hetzner Online GmbH\"\n84017152,84017407,101,Comcast Cable\n84082688,84082943,102,\"Best-Web_Hosting, LLC\"\n84082944,84083199,103,PebbleHost Ltd\n84148224,84148479,104,AFRIHOST SP (PTY) LTD\n84213760,84214015,105,Ghostly Internet\n84279296,84279551,106,HOSTKEY B.V.\n84344832,84345087,107,M247 Europe SRL\n84410368,84410623,108,NordVPN S.A.\n55832868898047719633825846016008519680,55832868977275882148090183609552470015,24940,Hetzner Online GmbH\nshort,row",
+   "spans": {
+    "4": [
+     [
+      "84410368",
+      "84410623"
+     ]
+    ],
+    "6": []
+   }
+  }
+ ],
+ "hidden": {
+  "/.env": true,
+  "/a/.git/config": true,
+  "/.environment": false,
+  "/.env.local": true,
+  "/wp-login.php": true,
+  "/WP-ADMIN/": true,
+  "/blog/wp-login.php": false,
+  "/wordpress": true,
+  "/wp-json/x": false,
+  "/phpmyadmin/": true,
+  "/cgi-bin/x": true,
+  "/environment": false,
+  "/x.env": false,
+  "//xmlrpc.php": true,
+  "/.well-known/x": false,
+  "/.DS_Store": true,
+  "/.htpasswd": true,
+  "/server-status": true,
+  "/actuator/health": true,
+  "/actuators": false
+ },
+ "local": {
+  "127.0.0.1": true,
+  "10.1.2.3": true,
+  "172.16.0.1": true,
+  "172.32.0.1": false,
+  "192.168.1.1": true,
+  "169.254.1.1": true,
+  "100.64.0.1": true,
+  "100.128.0.1": false,
+  "0.0.0.0": true,
+  "203.0.113.9": true,
+  "198.18.0.1": true,
+  "240.0.0.1": true,
+  "192.0.0.9": false,
+  "192.0.0.1": true,
+  "8.8.8.8": false,
+  "::1": true,
+  "::": true,
+  "fe80::1": true,
+  "fc00::1": true,
+  "2001:db8::1": true,
+  "2606:4700::1": false,
+  "2001:4860::1": false,
+  "2001:1::1": false,
+  "2001::1": true
+ },
+ "parse": {
+  "1.2.3.4": "1.2.3.4",
+  " 1.2.3.4 ": "1.2.3.4",
+  "::ffff:1.2.3.4": "1.2.3.4",
+  "01.2.3.4": null,
+  "1.2.3": null,
+  "1.2.3.4/24": null,
+  "2001:DB8::0:1": "2001:db8::1",
+  "": null,
+  "1.2.3.4:80": null,
+  "[::1]": null,
+  "2130706433": null,
+  "0x7f.0.0.1": null,
+  "2600:1f00:0001:2::5": "2600:1f00:1:2::5"
+ },
+ "contact": {
+  "": null,
+  "/contact/": {
+   "href": "/contact/",
+   "text": ""
+  },
+  "https://x.example/c": {
+   "href": "https://x.example/c",
+   "text": ""
+  },
+  "help@x.example": {
+   "href": "mailto:help@x.example",
+   "text": "help@x.example"
+  },
+  "mailto:help@x.example": {
+   "href": "mailto:help@x.example",
+   "text": "help@x.example"
+  },
+  "+1 (717) 555-0100": {
+   "href": "tel:+17175550100",
+   "text": "+1 (717) 555-0100"
+  },
+  "tel:5550100": {
+   "href": "tel:5550100",
+   "text": "5550100"
+  },
+  "//evil.example": null,
+  "javascript:alert(1)": null,
+  "call us": null,
+  "http://x.example": {
+   "href": "http://x.example",
+   "text": ""
+  }
+ },
+ "names": [
+  {
+   "what": "the packaged ones",
+   "names": null,
+   "ok": true
+  },
+  {
+   "what": "not a dict",
+   "names": [],
+   "ok": false
+  },
+  {
+   "what": "a kind missing",
+   "names": {
+    "scrapers": []
+   },
+   "ok": false
+  },
+  {
+   "what": "empty",
+   "names": {
+    "scrapers": [],
+    "hosting": [],
+    "vpn": [],
+    "not_hosting": [],
+    "robots": []
+   },
+   "ok": true
+  },
+  {
+   "what": "matches Chrome",
+   "names": {
+    "scrapers": [
+     "Chrome"
+    ],
+    "hosting": [],
+    "vpn": [],
+    "not_hosting": [],
+    "robots": []
+   },
+   "ok": false
+  },
+  {
+   "what": "matches Googlebot",
+   "names": {
+    "scrapers": [
+     "googlebot"
+    ],
+    "hosting": [],
+    "vpn": [],
+    "not_hosting": [],
+    "robots": []
+   },
+   "ok": false
+  },
+  {
+   "what": "too short",
+   "names": {
+    "scrapers": [
+     "bots"
+    ],
+    "hosting": [],
+    "vpn": [],
+    "not_hosting": [],
+    "robots": []
+   },
+   "ok": false
+  },
+  {
+   "what": "a pattern",
+   "names": {
+    "scrapers": [
+     ".*bot.*"
+    ],
+    "hosting": [],
+    "vpn": [],
+    "not_hosting": [],
+    "robots": []
+   },
+   "ok": false
+  },
+  {
+   "what": "home company",
+   "names": {
+    "scrapers": [],
+    "hosting": [
+     "Comcast Hosting"
+    ],
+    "vpn": [],
+    "not_hosting": [],
+    "robots": []
+   },
+   "ok": false
+  },
+  {
+   "what": "part of a home company",
+   "names": {
+    "scrapers": [],
+    "hosting": [],
+    "vpn": [
+     "veri"
+    ],
+    "not_hosting": [],
+    "robots": []
+   },
+   "ok": false
+  },
+  {
+   "what": "too many",
+   "names": {
+    "scrapers": [],
+    "hosting": [],
+    "vpn": [],
+    "not_hosting": [],
+    "robots": [
+     "Robot0",
+     "Robot1",
+     "Robot2",
+     "Robot3",
+     "Robot4",
+     "Robot5",
+     "Robot6",
+     "Robot7",
+     "Robot8",
+     "Robot9",
+     "Robot10",
+     "Robot11",
+     "Robot12",
+     "Robot13",
+     "Robot14",
+     "Robot15",
+     "Robot16",
+     "Robot17",
+     "Robot18",
+     "Robot19",
+     "Robot20",
+     "Robot21",
+     "Robot22",
+     "Robot23",
+     "Robot24",
+     "Robot25",
+     "Robot26",
+     "Robot27",
+     "Robot28",
+     "Robot29",
+     "Robot30",
+     "Robot31",
+     "Robot32",
+     "Robot33",
+     "Robot34",
+     "Robot35",
+     "Robot36",
+     "Robot37",
+     "Robot38",
+     "Robot39",
+     "Robot40",
+     "Robot41",
+     "Robot42",
+     "Robot43",
+     "Robot44",
+     "Robot45",
+     "Robot46",
+     "Robot47",
+     "Robot48",
+     "Robot49",
+     "Robot50",
+     "Robot51",
+     "Robot52",
+     "Robot53",
+     "Robot54",
+     "Robot55",
+     "Robot56",
+     "Robot57",
+     "Robot58",
+     "Robot59",
+     "Robot60",
+     "Robot61",
+     "Robot62",
+     "Robot63",
+     "Robot64",
+     "Robot65",
+     "Robot66",
+     "Robot67",
+     "Robot68",
+     "Robot69",
+     "Robot70",
+     "Robot71",
+     "Robot72",
+     "Robot73",
+     "Robot74",
+     "Robot75",
+     "Robot76",
+     "Robot77",
+     "Robot78",
+     "Robot79",
+     "Robot80",
+     "Robot81",
+     "Robot82",
+     "Robot83",
+     "Robot84",
+     "Robot85",
+     "Robot86",
+     "Robot87",
+     "Robot88",
+     "Robot89",
+     "Robot90",
+     "Robot91",
+     "Robot92",
+     "Robot93",
+     "Robot94",
+     "Robot95",
+     "Robot96",
+     "Robot97",
+     "Robot98",
+     "Robot99",
+     "Robot100",
+     "Robot101",
+     "Robot102",
+     "Robot103",
+     "Robot104",
+     "Robot105",
+     "Robot106",
+     "Robot107",
+     "Robot108",
+     "Robot109",
+     "Robot110",
+     "Robot111",
+     "Robot112",
+     "Robot113",
+     "Robot114",
+     "Robot115",
+     "Robot116",
+     "Robot117",
+     "Robot118",
+     "Robot119",
+     "Robot120",
+     "Robot121",
+     "Robot122",
+     "Robot123",
+     "Robot124",
+     "Robot125",
+     "Robot126",
+     "Robot127",
+     "Robot128",
+     "Robot129",
+     "Robot130",
+     "Robot131",
+     "Robot132",
+     "Robot133",
+     "Robot134",
+     "Robot135",
+     "Robot136",
+     "Robot137",
+     "Robot138",
+     "Robot139",
+     "Robot140",
+     "Robot141",
+     "Robot142",
+     "Robot143",
+     "Robot144",
+     "Robot145",
+     "Robot146",
+     "Robot147",
+     "Robot148",
+     "Robot149",
+     "Robot150",
+     "Robot151",
+     "Robot152",
+     "Robot153",
+     "Robot154",
+     "Robot155",
+     "Robot156",
+     "Robot157",
+     "Robot158",
+     "Robot159",
+     "Robot160",
+     "Robot161",
+     "Robot162",
+     "Robot163",
+     "Robot164",
+     "Robot165",
+     "Robot166",
+     "Robot167",
+     "Robot168",
+     "Robot169",
+     "Robot170",
+     "Robot171",
+     "Robot172",
+     "Robot173",
+     "Robot174",
+     "Robot175",
+     "Robot176",
+     "Robot177",
+     "Robot178",
+     "Robot179",
+     "Robot180",
+     "Robot181",
+     "Robot182",
+     "Robot183",
+     "Robot184",
+     "Robot185",
+     "Robot186",
+     "Robot187",
+     "Robot188",
+     "Robot189",
+     "Robot190",
+     "Robot191",
+     "Robot192",
+     "Robot193",
+     "Robot194",
+     "Robot195",
+     "Robot196",
+     "Robot197",
+     "Robot198",
+     "Robot199",
+     "Robot200",
+     "Robot201",
+     "Robot202",
+     "Robot203",
+     "Robot204",
+     "Robot205",
+     "Robot206",
+     "Robot207",
+     "Robot208",
+     "Robot209",
+     "Robot210",
+     "Robot211",
+     "Robot212",
+     "Robot213",
+     "Robot214",
+     "Robot215",
+     "Robot216",
+     "Robot217",
+     "Robot218",
+     "Robot219",
+     "Robot220",
+     "Robot221",
+     "Robot222",
+     "Robot223",
+     "Robot224",
+     "Robot225",
+     "Robot226",
+     "Robot227",
+     "Robot228",
+     "Robot229",
+     "Robot230",
+     "Robot231",
+     "Robot232",
+     "Robot233",
+     "Robot234",
+     "Robot235",
+     "Robot236",
+     "Robot237",
+     "Robot238",
+     "Robot239",
+     "Robot240",
+     "Robot241",
+     "Robot242",
+     "Robot243",
+     "Robot244",
+     "Robot245",
+     "Robot246",
+     "Robot247",
+     "Robot248",
+     "Robot249",
+     "Robot250",
+     "Robot251",
+     "Robot252",
+     "Robot253",
+     "Robot254",
+     "Robot255",
+     "Robot256",
+     "Robot257",
+     "Robot258",
+     "Robot259",
+     "Robot260",
+     "Robot261",
+     "Robot262",
+     "Robot263",
+     "Robot264",
+     "Robot265",
+     "Robot266",
+     "Robot267",
+     "Robot268",
+     "Robot269",
+     "Robot270",
+     "Robot271",
+     "Robot272",
+     "Robot273",
+     "Robot274",
+     "Robot275",
+     "Robot276",
+     "Robot277",
+     "Robot278",
+     "Robot279",
+     "Robot280",
+     "Robot281",
+     "Robot282",
+     "Robot283",
+     "Robot284",
+     "Robot285",
+     "Robot286",
+     "Robot287",
+     "Robot288",
+     "Robot289",
+     "Robot290",
+     "Robot291",
+     "Robot292",
+     "Robot293",
+     "Robot294",
+     "Robot295",
+     "Robot296",
+     "Robot297",
+     "Robot298",
+     "Robot299",
+     "Robot300",
+     "Robot301",
+     "Robot302",
+     "Robot303",
+     "Robot304",
+     "Robot305",
+     "Robot306",
+     "Robot307",
+     "Robot308",
+     "Robot309",
+     "Robot310",
+     "Robot311",
+     "Robot312",
+     "Robot313",
+     "Robot314",
+     "Robot315",
+     "Robot316",
+     "Robot317",
+     "Robot318",
+     "Robot319",
+     "Robot320",
+     "Robot321",
+     "Robot322",
+     "Robot323",
+     "Robot324",
+     "Robot325",
+     "Robot326",
+     "Robot327",
+     "Robot328",
+     "Robot329",
+     "Robot330",
+     "Robot331",
+     "Robot332",
+     "Robot333",
+     "Robot334",
+     "Robot335",
+     "Robot336",
+     "Robot337",
+     "Robot338",
+     "Robot339",
+     "Robot340",
+     "Robot341",
+     "Robot342",
+     "Robot343",
+     "Robot344",
+     "Robot345",
+     "Robot346",
+     "Robot347",
+     "Robot348",
+     "Robot349",
+     "Robot350",
+     "Robot351",
+     "Robot352",
+     "Robot353",
+     "Robot354",
+     "Robot355",
+     "Robot356",
+     "Robot357",
+     "Robot358",
+     "Robot359",
+     "Robot360",
+     "Robot361",
+     "Robot362",
+     "Robot363",
+     "Robot364",
+     "Robot365",
+     "Robot366",
+     "Robot367",
+     "Robot368",
+     "Robot369",
+     "Robot370",
+     "Robot371",
+     "Robot372",
+     "Robot373",
+     "Robot374",
+     "Robot375",
+     "Robot376",
+     "Robot377",
+     "Robot378",
+     "Robot379",
+     "Robot380",
+     "Robot381",
+     "Robot382",
+     "Robot383",
+     "Robot384",
+     "Robot385",
+     "Robot386",
+     "Robot387",
+     "Robot388",
+     "Robot389",
+     "Robot390",
+     "Robot391",
+     "Robot392",
+     "Robot393",
+     "Robot394",
+     "Robot395",
+     "Robot396",
+     "Robot397",
+     "Robot398",
+     "Robot399",
+     "Robot400",
+     "Robot401",
+     "Robot402",
+     "Robot403",
+     "Robot404",
+     "Robot405",
+     "Robot406",
+     "Robot407",
+     "Robot408",
+     "Robot409",
+     "Robot410",
+     "Robot411",
+     "Robot412",
+     "Robot413",
+     "Robot414",
+     "Robot415",
+     "Robot416",
+     "Robot417",
+     "Robot418",
+     "Robot419",
+     "Robot420",
+     "Robot421",
+     "Robot422",
+     "Robot423",
+     "Robot424",
+     "Robot425",
+     "Robot426",
+     "Robot427",
+     "Robot428",
+     "Robot429",
+     "Robot430",
+     "Robot431",
+     "Robot432",
+     "Robot433",
+     "Robot434",
+     "Robot435",
+     "Robot436",
+     "Robot437",
+     "Robot438",
+     "Robot439",
+     "Robot440",
+     "Robot441",
+     "Robot442",
+     "Robot443",
+     "Robot444",
+     "Robot445",
+     "Robot446",
+     "Robot447",
+     "Robot448",
+     "Robot449",
+     "Robot450",
+     "Robot451",
+     "Robot452",
+     "Robot453",
+     "Robot454",
+     "Robot455",
+     "Robot456",
+     "Robot457",
+     "Robot458",
+     "Robot459",
+     "Robot460",
+     "Robot461",
+     "Robot462",
+     "Robot463",
+     "Robot464",
+     "Robot465",
+     "Robot466",
+     "Robot467",
+     "Robot468",
+     "Robot469",
+     "Robot470",
+     "Robot471",
+     "Robot472",
+     "Robot473",
+     "Robot474",
+     "Robot475",
+     "Robot476",
+     "Robot477",
+     "Robot478",
+     "Robot479",
+     "Robot480",
+     "Robot481",
+     "Robot482",
+     "Robot483",
+     "Robot484",
+     "Robot485",
+     "Robot486",
+     "Robot487",
+     "Robot488",
+     "Robot489",
+     "Robot490",
+     "Robot491",
+     "Robot492",
+     "Robot493",
+     "Robot494",
+     "Robot495",
+     "Robot496",
+     "Robot497",
+     "Robot498",
+     "Robot499",
+     "Robot500",
+     "Robot501",
+     "Robot502",
+     "Robot503",
+     "Robot504",
+     "Robot505",
+     "Robot506",
+     "Robot507",
+     "Robot508",
+     "Robot509",
+     "Robot510",
+     "Robot511",
+     "Robot512",
+     "Robot513",
+     "Robot514",
+     "Robot515",
+     "Robot516",
+     "Robot517",
+     "Robot518",
+     "Robot519",
+     "Robot520",
+     "Robot521",
+     "Robot522",
+     "Robot523",
+     "Robot524",
+     "Robot525",
+     "Robot526",
+     "Robot527",
+     "Robot528",
+     "Robot529",
+     "Robot530",
+     "Robot531",
+     "Robot532",
+     "Robot533",
+     "Robot534",
+     "Robot535",
+     "Robot536",
+     "Robot537",
+     "Robot538",
+     "Robot539",
+     "Robot540",
+     "Robot541",
+     "Robot542",
+     "Robot543",
+     "Robot544",
+     "Robot545",
+     "Robot546",
+     "Robot547",
+     "Robot548",
+     "Robot549",
+     "Robot550",
+     "Robot551",
+     "Robot552",
+     "Robot553",
+     "Robot554",
+     "Robot555",
+     "Robot556",
+     "Robot557",
+     "Robot558",
+     "Robot559",
+     "Robot560",
+     "Robot561",
+     "Robot562",
+     "Robot563",
+     "Robot564",
+     "Robot565",
+     "Robot566",
+     "Robot567",
+     "Robot568",
+     "Robot569",
+     "Robot570",
+     "Robot571",
+     "Robot572",
+     "Robot573",
+     "Robot574",
+     "Robot575",
+     "Robot576",
+     "Robot577",
+     "Robot578",
+     "Robot579",
+     "Robot580",
+     "Robot581",
+     "Robot582",
+     "Robot583",
+     "Robot584",
+     "Robot585",
+     "Robot586",
+     "Robot587",
+     "Robot588",
+     "Robot589",
+     "Robot590",
+     "Robot591",
+     "Robot592",
+     "Robot593",
+     "Robot594",
+     "Robot595",
+     "Robot596",
+     "Robot597",
+     "Robot598",
+     "Robot599",
+     "Robot600"
+    ]
+   },
+   "ok": false
+  },
+  {
+   "what": "a number",
+   "names": {
+    "scrapers": [],
+    "hosting": [],
+    "vpn": [],
+    "not_hosting": [],
+    "robots": [
+     5
+    ]
+   },
+   "ok": false
+  },
+  {
+   "what": "fine",
+   "names": {
+    "scrapers": [
+     "NewScraperBot"
+    ],
+    "hosting": [],
+    "vpn": [],
+    "not_hosting": [],
+    "robots": []
+   },
+   "ok": true
+  }
+ ],
+ "mostly_without": [
+  {
+   "without": 5,
+   "kept": 0,
+   "seconds": 9999,
+   "program": false
+  },
+  {
+   "without": 6,
+   "kept": 0,
+   "seconds": 599,
+   "program": false
+  },
+  {
+   "without": 6,
+   "kept": 0,
+   "seconds": 600,
+   "program": true
+  },
+  {
+   "without": 8,
+   "kept": 2,
+   "seconds": 600,
+   "program": true
+  },
+  {
+   "without": 8,
+   "kept": 3,
+   "seconds": 600,
+   "program": false
+  },
+  {
+   "without": 100,
+   "kept": 25,
+   "seconds": 600,
+   "program": true
+  },
+  {
+   "without": 100,
+   "kept": 26,
+   "seconds": 600,
+   "program": false
+  }
+ ],
+ "csp": [
+  {
+   "before": "default-src 'self'",
+   "after": {
+    "default-src": [
+     "'self'"
+    ],
+    "script-src": [
+     "'self'",
+     "https://challenges.cloudflare.com"
+    ],
+    "frame-src": [
+     "'self'",
+     "https://challenges.cloudflare.com"
+    ]
+   }
+  },
+  {
+   "before": "script-src 'none'; frame-src 'none'",
+   "after": {
+    "script-src": [
+     "https://challenges.cloudflare.com"
+    ],
+    "frame-src": [
+     "https://challenges.cloudflare.com"
+    ]
+   }
+  },
+  {
+   "before": "img-src *",
+   "after": {
+    "img-src": [
+     "*"
+    ]
+   }
+  },
+  {
+   "before": "default-src 'self'; script-src 'self' 'nonce-abc'; script-src-elem 'self'",
+   "after": {
+    "default-src": [
+     "'self'"
+    ],
+    "script-src": [
+     "'self'",
+     "'nonce-abc'",
+     "https://challenges.cloudflare.com"
+    ],
+    "script-src-elem": [
+     "'self'",
+     "https://challenges.cloudflare.com"
+    ],
+    "frame-src": [
+     "'self'",
+     "https://challenges.cloudflare.com"
+    ]
+   }
+  },
+  {
+   "before": "child-src 'self'; script-src https://challenges.cloudflare.com",
+   "after": {
+    "child-src": [
+     "'self'"
+    ],
+    "script-src": [
+     "https://challenges.cloudflare.com"
+    ],
+    "frame-src": [
+     "'self'",
+     "https://challenges.cloudflare.com"
+    ]
+   }
+  }
+ ],
+ "pass": [
+  {
+   "secret": "secret-key",
+   "now": 1999999999,
+   "cookie": "v1.0123456789abcdef.2000000000.1b544b5213b7119c2209e3feaac657bf3bd7c08de7741f4167b393f7f10d84b3",
+   "id": "0123456789abcdef"
+  },
+  {
+   "secret": "secret-key",
+   "now": 2000000000,
+   "cookie": "v1.0123456789abcdef.2000000000.1b544b5213b7119c2209e3feaac657bf3bd7c08de7741f4167b393f7f10d84b3",
+   "id": ""
+  },
+  {
+   "secret": "other",
+   "now": 1999999999,
+   "cookie": "v1.0123456789abcdef.2000000000.1b544b5213b7119c2209e3feaac657bf3bd7c08de7741f4167b393f7f10d84b3",
+   "id": ""
+  },
+  {
+   "secret": "secret-key",
+   "now": 1,
+   "cookie": "",
+   "id": ""
+  },
+  {
+   "secret": "secret-key",
+   "now": 1,
+   "cookie": "x",
+   "id": ""
+  },
+  {
+   "secret": "secret-key",
+   "now": 1,
+   "cookie": "v1.0123456789abcdef.2000000000.1b544b5213b7119c2209e3feaac657bf3bd7c08de7741f4167b393f7f10d84b",
+   "id": ""
+  },
+  {
+   "secret": "secret-key",
+   "now": 1,
+   "cookie": "v1.0123456789abcdef.2000000000.1b544b5213b7119c2209e3feaac657bf3bd7c08de7741f4167b393f7f10d84b30",
+   "id": ""
+  },
+  {
+   "secret": "secret-key",
+   "now": 1,
+   "cookie": "v1.0123456789abcdef.3000000000.1b544b5213b7119c2209e3feaac657bf3bd7c08de7741f4167b393f7f10d84b3",
+   "id": ""
+  },
+  {
+   "secret": "secret-key",
+   "now": 1,
+   "cookie": "v1..2000000000.1b544b5213b7119c2209e3feaac657bf3bd7c08de7741f4167b393f7f10d84b3",
+   "id": ""
+  },
+  {
+   "secret": "secret-key",
+   "now": 1,
+   "cookie": "V1.0123456789ABCDEF.2000000000.1B544B5213B7119C2209E3FEAAC657BF3BD7C08DE7741F4167B393F7F10D84B3",
+   "id": ""
+  },
+  {
+   "secret": "secret-key",
+   "now": 1,
+   "cookie": "v2.0123456789abcdef.2000000000.1b544b5213b7119c2209e3feaac657bf3bd7c08de7741f4167b393f7f10d84b3",
+   "id": ""
+  },
+  {
+   "secret": "secret-key",
+   "now": 1,
+   "cookie": "v1.0123456789abcdef.NaN.1b544b5213b7119c2209e3feaac657bf3bd7c08de7741f4167b393f7f10d84b3",
+   "id": ""
+  },
+  {
+   "secret": "secret-key",
+   "now": 1,
+   "cookie": "v1.0123456789abcdef.-5.1b544b5213b7119c2209e3feaac657bf3bd7c08de7741f4167b393f7f10d84b3",
+   "id": ""
+  }
+ ],
+ "next": {
+  "/a/b?c=d&e": "/a/b?c=d&e",
+  "": "/",
+  "/": "/",
+  "//evil.example": "/",
+  "/\\evil.example": "/",
+  "https://evil.example/": "/",
+  "javascript:alert(1)": "/",
+  "a/b": "/",
+  "/a\\b": "/",
+  "/a\nb": "/",
+  "/\t/evil.example": "/",
+  " /a": "/",
+  "/%0d%0aSet-Cookie:x": "/%0d%0aSet-Cookie:x",
+  "///evil.example": "/",
+  "/café": "/café",
+  "/a//b": "/a//b"
+ },
+ "language": {
+  "": "en",
+  "de": "de",
+  "de-AT,de;q=0.9,en;q=0.8": "de",
+  "en-US,en;q=0.9,de;q=0.8": "en",
+  "pt-BR,pt;q=0.9": "pt-BR",
+  "pt": "pt-BR",
+  "pt-PT": "pt-BR",
+  "ja,fr;q=0.5": "fr",
+  "ja": "en",
+  "fr;q=0.2,nl;q=0.9": "nl",
+  "de;q=0,es": "es",
+  "*": "en",
+  ";;,q=": "en",
+  "NL": "nl"
+ }
+}

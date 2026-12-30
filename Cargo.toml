@@ -1,0 +1,40 @@
+[package]
+name = "scraper-check"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.88"
+description = "An \"Are you human?\" page for the visitors who look like scrapers and AI crawlers, and only for them."
+license = "MIT"
+repository = "https://github.com/JDODER260/scraper-check-rust"
+documentation = "https://docs.rs/scraper-check"
+readme = "README.md"
+keywords = ["scraper", "bot", "ai-crawler", "turnstile", "captcha"]
+categories = ["web-programming"]
+include = ["src/**", "data/**", "README.md", "CHANGELOG.md", "LICENSE", "DISCLAIMER.md"]
+
+[features]
+default = ["rustls"]
+# How lists are downloaded and the provider is asked: with Rust's own TLS, or with the system's.
+rustls = ["ureq/rustls"]
+native-tls = ["ureq/native-tls"]
+# A Store that all servers share.
+redis = ["dep:redis"]
+
+[dependencies]
+getrandom = "0.4"
+hmac = "0.13"
+http = "1"
+log = "0.4"
+redis = { version = "1", optional = true, default-features = false, features = ["script"] }
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+sha2 = "0.11"
+ureq = { version = "3", default-features = false }
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[lints.clippy]
+type_complexity = "allow"     # written out, a setting shows what it wants

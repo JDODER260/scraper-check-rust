@@ -1,0 +1,24 @@
+# Publish a release on GitHub (a tag like v0.2.0), and it goes to crates.io. No password or key: crates.io trusts exactly this file in this repository.
+name: Release
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: crates
+    permissions: {contents: read, id-token: write}
+    steps:
+      - uses: actions/checkout@v7
+      - name: The tag must be the version
+        env: {TAG: "${{ github.event.release.tag_name }}"}
+        run: grep -q "^version = \"${TAG#v}\"" Cargo.toml || { echo "::error::the tag $TAG is not the version in Cargo.toml"; exit 1; }
+      - uses: rust-lang/crates-io-auth-action@v1
+        id: auth
+      - run: cargo publish
+        env: {CARGO_REGISTRY_TOKEN: "${{ steps.auth.outputs.token }}"}

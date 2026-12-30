@@ -1,0 +1,6 @@
+target/
+appmap.log
+Cargo.lock
+addresses.bin
+*.part
+*.updating

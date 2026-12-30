@@ -1,0 +1,39 @@
+name: Tests
+
+# Everything here is done in under a minute. Keep it so.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  CARGO_PROFILE_DEV_DEBUG: "0"
+  CARGO_INCREMENTAL: "0"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {rust: "1.88", features: "--no-default-features --features native-tls,redis"}
+          - {rust: stable, features: "--features redis"}
+    steps:
+      - uses: actions/checkout@v7
+      - run: rustup toolchain install ${{ matrix.rust }} --profile minimal --component clippy --component rustfmt && rustup default ${{ matrix.rust }}
+      - uses: Swatinem/rust-cache@v2
+      - run: docker run -d -p 6379:6379 redis:8-alpine
+      - run: cargo test ${{ matrix.features }}
+        env: {REDIS_URL: "redis://localhost:6379/9"}
+      - if: matrix.rust == 'stable'
+        run: cargo fmt --check && cargo clippy --features redis -- -D warnings
